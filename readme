@@ -1,0 +1,22 @@
+# Microsphere-AI Pipeline
+
+## 简介  
+这个项目旨在将 **微球成像图像** 与 **深度学习图像处理 (去噪 / 超分 /增强 /检测)** 结合，  
+实现材料 / 微结构 / 表面 /缺陷 /纳米结构 的自动化图像优化与质量分析。
+
+## 功能 / Pipeline  
+1. 图像预处理 (配准 /对齐 /裁剪 /标准化)  
+2. 图像去噪 / 去模糊 (denoising / deblurring)  
+3. 超分辨率重建 (Super-Resolution, SR)  
+4. (可选) 缺陷检测 / 分割 / QC 判定 / 测量  
+
+## 环境依赖  
+- Python 3.9+  
+- torch, torchvision  
+- opencv-python  
+- numpy  
+- basicsr (for SR)  
+- … (视具体需要)
+
+```bash
+pip install -r requirements.txt
